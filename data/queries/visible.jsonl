@@ -48,3 +48,13 @@
 {"qid": "q048", "query": "convocation gown collection", "user_role": "student", "relevant": [], "slice": "no_answer"}
 {"qid": "q049", "query": "CSE 4115 midterm date", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "stale"}
 {"qid": "q050", "query": "BSSE semester fee amount", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "stale"}
+{"qid": "s001", "query": "makeup class on 3 December 2026", "user_role": "student", "relevant": ["IIT-2026-165"], "slice": "date"}
+{"qid": "s002", "query": "MSSE 605 teaching assistant apply by when", "user_role": "student", "relevant": ["IIT-2026-145"], "slice": "course_code"}
+{"qid": "s003", "query": "computer accessories er quotation december e kobe joma dite hobe", "user_role": "student", "relevant": ["IIT-2026-182"], "slice": "banglish"}
+{"qid": "s004", "query": "প্রজেক্টর কেনার দরপত্র ডিসেম্বরের কত তারিখের মধ্যে জমা দিতে হবে", "user_role": "student", "relevant": ["IIT-2026-010"], "slice": "bangla→english"}
+{"qid": "s005", "query": "২০২৬ সালের ডিসেম্বরে ক্রীড়া প্রতিযোগিতা কবে হবে", "user_role": "student", "relevant": ["IIT-2026-071"], "slice": "bangla"}
+{"qid": "s006", "query": "নভেম্বর ২০২৬-এর সাংস্কৃতিক ক্লাবের অনুষ্ঠানে নাম নিবন্ধন", "user_role": "student", "relevant": ["IIT-2026-076"], "slice": "bangla"}
+{"qid": "s007", "query": "CSE 4103 midterm kon din", "user_role": "student", "relevant": ["IIT-2026-088"], "slice": "stale"}
+{"qid": "s008", "query": "2nd semester invigilation duty roster", "user_role": "faculty", "relevant": ["IIT-2026-031"], "slice": "permission"}
+{"qid": "s009", "query": "gymnasium membership fee", "user_role": "student", "relevant": [], "slice": "no_answer"}
+{"qid": "s010", "query": "which lab is used for CSE 3106 Database Systems Lab", "user_role": "student", "relevant": ["IIT-2026-091"], "slice": "table"}
